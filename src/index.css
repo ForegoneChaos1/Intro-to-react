@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+  @theme {
+            --color-backgroundlight: hsl(0, 0%, 99%);
+            --color-elementlight: hsl(0, 100%, 100%);
+            --color-blue-950: hsl(207, 26%, 17%);
+            --color-blue-900: hsl(209, 23%, 22%);
+            --color-white: hsl(0, 100%, 100%);
+        }
+*{
+  font-family: "Nunito Sans", sans-serif;
+}
