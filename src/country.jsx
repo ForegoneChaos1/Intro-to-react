@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
+
 import Nav from './navbar/nav'
 import { ArrowLeftIcon } from '@phosphor-icons/react'
 import { useNavigate, useParams } from 'react-router-dom'
@@ -14,7 +15,7 @@ const Country = () => {
         const fetchdata = async () => {
             const response = await getCountries()
             const country = response.filter((country) => country.name.toLowerCase() === id.toLowerCase())
-            console.log(country)
+            // console.log(country)
             setData(country)
         }
         fetchdata()
